@@ -87,7 +87,7 @@ forge test --fork-url https://rpc-test.qday.info --match-contract AevumPayForkTe
 ### 2. Web app — local
 
 ```bash
-cd web && python3 -m http.server 8080   # open http://127.0.0.1:8080
+cd docs && python3 -m http.server 8080   # open http://127.0.0.1:8080
 ```
 
 Connect MetaMask, switch to Aevum Testnet (the app offers to add chain 44005).
@@ -130,7 +130,7 @@ test/AevumPayFork.t.sol 3 fork tests vs the real tUSD8 on Aevum
 test/MockUSD8.sol       USDC-style mock token (ERC-20 + EIP-3009)
 script/Deploy.s.sol     forge deploy script (legacy tx, Shanghai EVM)
 scripts/                deploy.mjs · e2e.mjs · relay-gasless.mjs (ethers v6)
-web/                    static single-page app (ethers v6 via esm.sh, no build step)
+docs/                   static single-page app (ethers v6 via esm.sh, no build step; served by GitHub Pages)
 ```
 
 ## Aevum specifics handled
