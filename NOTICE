@@ -1,0 +1,8 @@
+Third-party code in this repository
+----------------------------------
+- lib/forge-std — Foundry standard library, MIT License
+  (https://github.com/foundry-rs/forge-std). Vendored so the repo builds
+  from a plain clone with no submodule step.
+- No starter-kit code was copied. The design follows patterns documented in
+  the official Aevum starter-kit docs (aevum-starter-kit.vercel.app/docs):
+  EIP-3009 nonce binding, chunked log reads, legacy transactions.

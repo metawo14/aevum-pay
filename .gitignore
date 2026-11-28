@@ -1,0 +1,16 @@
+# keys — NEVER commit
+deployer.json
+*.key
+.env
+.env.*
+# build artifacts
+out/
+cache/
+broadcast/
+# node
+node_modules/
+scripts/node_modules/
+# logs
+*.log
+# local notes (not part of the submission)
+STATE.md
